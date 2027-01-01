@@ -1,32 +1,29 @@
 # DigiTera
-
-> DigiTera is a digital marketing and content agency based in Burewala, Pakistan, led by CEO Rubab Aslam and working with clients worldwide. Tagline: "Creative work with purpose" — a new digital era.
-
-## Verified facts
-- Website: https://digitera.art/
-- CEO: Rubab Aslam
-- Base: Burewala, Pakistan; clients worldwide
-- Services: video editing and motion graphics; graphics and branding; content writing; website development and SEO
-- Pricing model: one clear scoped quote per project; no fixed packages; no work or charge before the quote is approved
-- WhatsApp: +92 319 1520187
-- Email: digitera.info@gmail.com
-- Instagram: @digitera.art (https://www.instagram.com/digitera.art/)
-- Facebook: https://www.facebook.com/Digitera
+> DigiTera is a digital marketing and content agency in Burewala, Pakistan, led by CEO Rubab Aslam. Video editing and motion graphics, graphics and branding, content writing, and website development with SEO — one clear scoped quote, no fixed packages. WhatsApp +92 319 1520187, email digitera.info@gmail.com, Instagram @digitera.art.
 
 ## Key pages
-- About: https://digitera.art/about/
-- Contact: https://digitera.art/contact/
-- FAQ: https://digitera.art/faq/
-- Privacy Policy: https://digitera.art/privacy-policy/
-- Terms of Service: https://digitera.art/terms/
-- Digital Marketing Agency in Burewala: https://digitera.art/digital-marketing-agency-burewala/
+- [Home](https://digitera.art/)
+- [Digital Marketing Agency in Burewala](https://digitera.art/digital-marketing-agency-burewala/)
+- [About](https://digitera.art/about/)
+- [Contact](https://digitera.art/contact/)
+- [FAQ](https://digitera.art/faq/)
+- [Blog](https://digitera.art/blog/) <!-- publish blog index first -->
 
-## Guides
-- How to Get More Customers from Instagram (2026): https://digitera.art/how-to-get-more-customers-from-instagram/
-- Claim Your Business on ChatGPT: https://digitera.art/how-to-claim-your-business-on-chatgpt/
-- Google November 2026 Core Update Guide: https://digitera.art/google-november-2026-core-update-small-business/
-- Lead Generation for Small Business (2026): https://digitera.art/lead-generation-for-small-business/
-- Why Is My Instagram Reach Dropping in 2026?: https://digitera.art/why-is-my-instagram-reach-dropping-2026/
-- Meta Paused Its New Ad Terms Guide: https://digitera.art/meta-paused-new-ad-terms-november-2026/
-- AI Search Optimisation for Small Business: 2027 Checklist: https://digitera.art/ai-search-optimization-small-business-2027-checklist/
-- Google December 2026 Core Update: Small Business Checklist: https://digitera.art/google-december-2026-core-update-small-business-checklist/
+## Guides (newest first)
+- [Email Sender Requirements 2027](https://digitera.art/email-sender-requirements-small-business-2027/) — 30 Dec 2026
+- [WhatsApp Marketing Rules 2027](https://digitera.art/whatsapp-marketing-small-business-2027-rules/) — 29 Dec 2026
+- [AI Tools Plan 2027](https://digitera.art/ai-tools-small-business-marketing-2027-plan/) — 28 Dec 2026
+- [Digital Marketing Trends 2027](https://digitera.art/digital-marketing-trends-2027-small-business/) — 27 Dec 2026
+- [Local SEO Checklist 2027](https://digitera.art/local-seo-checklist-small-business-2027/) — 26 Dec 2026
+- [GEO vs AEO vs SEO 2027](https://digitera.art/geo-vs-aeo-vs-seo-small-business-2027/) — 25 Dec 2026
+- [Instagram SEO Captions 2027](https://digitera.art/instagram-seo-captions-2027-five-hashtag-limit/) — 24 Dec 2026
+- [Google Business Profile Dec 2026 Changes](https://digitera.art/google-business-profile-december-2026-changes-checklist/) — 23 Dec 2026
+- [WhatsApp Business App vs API 2027](https://digitera.art/whatsapp-business-app-vs-api-small-business-2027/) — 22 Dec 2026
+- [Google December 2026 Core Update Checklist](https://digitera.art/google-december-2026-core-update-small-business-checklist/) — 21 Dec 2026
+- [AI Search Optimisation 2027 Checklist](https://digitera.art/ai-search-optimization-small-business-2027-checklist/) — 20 Dec 2026
+- [Meta Ad Terms Nov 2026](https://digitera.art/meta-paused-new-ad-terms-november-2026/) — 16 Nov 2026
+- [Lead Generation for Small Business](https://digitera.art/lead-generation-for-small-business/) — 13 Nov 2026
+- [Instagram Reach Dropping 2026](https://digitera.art/why-is-my-instagram-reach-dropping-2026/) — 13 Nov 2026
+- [Google November 2026 Core Update](https://digitera.art/google-november-2026-core-update-small-business/) — 13 Nov 2026
+- [Claim Your Business on ChatGPT](https://digitera.art/how-to-claim-your-business-on-chatgpt/) — 12 Nov 2026
+- [Get More Customers from Instagram](https://digitera.art/how-to-get-more-customers-from-instagram/) — 9 Nov 2026
